@@ -1,8 +1,8 @@
 {
- "kr_version": "v1.7.9",
+ "kr_version": "v1.8.0",
  "us_version": "v2.7.6-us",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.7.9-v2.7.6-us.zip.b64",
- "sha256": "fd31df86277760096eaaf3b70102d06488df892e48b2b77190a35efc74d648f4",
- "notes": "자동 업데이트 기능 추가 (설정·키·데이터 보존, 이전 버전 복구 가능). 매매 로직 변경 없음.",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.0-v2.7.6-us.zip.b64",
+ "sha256": "c88b3e04a3d8b35e21ab9d07574c435ebfc0d73918afa606b18fa86a80e26a62",
+ "notes": "보조 후보 2개(보정 재돌파+52주 고점 -15% 이내, 보정 재돌파+MA120 위+국면적합) 가상 슬리브 기록 전용 추가. 실제 모의 주문·점수·손절 변경 없음.",
  "published_at": "2026-12-18"
 }
