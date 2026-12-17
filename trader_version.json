@@ -1,0 +1,8 @@
+{
+ "kr_version": "v1.7.9",
+ "us_version": "v2.7.6-us",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.7.9-v2.7.6-us.zip.b64",
+ "sha256": "fd31df86277760096eaaf3b70102d06488df892e48b2b77190a35efc74d648f4",
+ "notes": "자동 업데이트 기능 추가 (설정·키·데이터 보존, 이전 버전 복구 가능). 매매 로직 변경 없음.",
+ "published_at": "2026-12-18"
+}
