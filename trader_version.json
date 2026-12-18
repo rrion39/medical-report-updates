@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.14",
+  "kr_version": "v1.8.15",
   "us_version": "v2.7.8-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.14-v2.7.8-us.zip.b64",
-  "sha256": "177f3b2075d0d9b962ee402780eaa7c685842d510d458ee10622e9353494e3f5",
-  "notes": "잔여 종목 슬롯 제외: 2차 분할매도 완료 잔여(약 30%)는 최대 보유 종목 수에서 제외하고 신규 종목을 채운다. 1차 매도만 된 종목은 활성 포함. 현금 상한(활성 총 한도+잔여 평가액)·국면·하루 제한·추격/잡주 필터 유지, 화면에 활성/잔여 구분 표시.",
-  "issued_at": "2026-12-18T17:06:43+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.15-v2.7.8-us.zip.b64",
+  "sha256": "129d713eee3ee332c555e9608f652b9b11fcf7bdc65aed6868e68aaf372072f2",
+  "notes": "눌림 깊이 구간 가상 테스트: 상승전 눌림돌파 B 기록을 깊이 -2~-5%/-5~-15%/-15% 초과 구간별 가상 슬리브에도 나눠 쌓는다(깊이/기간 분해 백테스트 근거, 재돌파 확인 +0.62% vs 자리 진입 +0.27%). 실제 주문·점수·국면 규칙 무변경, 가상 기록 전용.",
+  "issued_at": "2026-12-18T17:14:09+00:00",
   "expires_at": "2027-03-18T09:30:31+00:00",
   "signature_alg": "ed25519",
-  "signature": "Jl/ecCC3rAZJJMlzXuM0UqzqPgASzGp4KdnbW2070IRegV7jdyLGCqIi7G8SaIjwWje4Xs6vrJ/mL2TBdIFsBw=="
+  "signature": "zMbbGgt/vE+VpkOev4wodlCP9N9C/LilKp31I4WDTJPCyOv4PqT4ICEV/Vuf2AhEbthEdIp+qbplVJZh5Ga+Dw=="
 }
