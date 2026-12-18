@@ -1,8 +1,8 @@
 {
-  "kr_version": "v1.8.3",
+  "kr_version": "v1.8.4",
   "us_version": "v2.7.6-us",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.3-v2.7.6-us.zip.b64",
-  "sha256": "cbcbcd0b7980dfff7a808f98acefcddd34eeacefe3e4ac2777febeeee58ba47e",
-  "notes": "가상 슬리브 평단·손익·통계 표시: 전용 창 보유 표에 평단·매입금액·평가금액·평가손익(전체/기법별), 통계 탭에 승/패·승률·실현/평가/합계손익·기대손익·PF·평균 이익/손실·최고/최악·평균 보유·청산 사유 추가. 메인·휴대폰에도 평가/실현/합계손익 표시. 실제 모의 주문·점수·손절 변경 없음.",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.4-v2.7.6-us.zip.b64",
+  "sha256": "cac7989e25e6548d154e1a64523cd14aefb91703e1f9d1359041d40729784ef0",
+  "notes": "오르비텍형 기법 가상 슬리브 전용 추가: 상한가급 급등 후 거래량 건조 눌림·저점 상승·재돌파를 엄격형(+5%)·강한 재돌파형(+10%)·가짜 돌파 대응형(진입 후 3평일 내 돌파선 이탈 조기청산) 세 슬리브로 기록만 합니다. 시총 500억~3,000억 소형주는 가상 전용 순환 스캔으로만 봅니다. 실제 모의 주문·점수·가산·추격 차단·잡주 필터 변경 없음. 한 달 추적 후 기법 보완 예정.",
   "published_at": "2026-12-18"
 }
