@@ -1,8 +1,12 @@
 {
-  "kr_version": "v1.8.8",
+  "kr_version": "v1.8.9",
   "us_version": "v2.7.7-us",
   "published_at": "2026-12-18",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.8-v2.7.7-us.zip.b64",
-  "sha256": "553488e0154fb1da7ec30c9543ee4bc76971375aa95a0b04adb5691ffefe8892",
-  "notes": "보안 강화: 업데이트 주소 허용목록·zip 폭탄/중복/링크 거부, 로컬 브리지 Host 검사·본문 제한, 휴대폰 화면 이스케이프·CSP·세션 12시간, 대시보드 URL 우회 차단. 매매 로직 변경 없음."
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.9-v2.7.7-us.zip.b64",
+  "sha256": "32954fd48173ffb00b55ab17ce65b0037194a16f278b2aebbb75a210db4017e8",
+  "notes": "보안 보완: 업데이트 manifest Ed25519 서명 검증(저장소 탈취 시 위조 거부, 90일 유효), 휴대폰 서버 사설망 전용·Host 검사·인증 실패 차단·선택적 HTTPS. 매매 로직 변경 없음.",
+  "issued_at": "2026-12-18T05:42:43+00:00",
+  "expires_at": "2027-03-18T05:42:43+00:00",
+  "signature_alg": "ed25519",
+  "signature": "KOEpVUY8HgQfbwreY1BpXtOnMdvrG08KOVN1FGI36RquARFC2e5vTbjBuH1B0fGXM8BqWmhOBdvxKkFs3oJrDg=="
 }
