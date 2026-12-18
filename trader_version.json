@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.13",
-  "us_version": "v2.7.7-us",
-  "published_at": "2026-12-18",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.13-v2.7.7-us.zip.b64",
-  "sha256": "045b87292be22c15a31cd3987f19900914502f428bde1221ce126ba81da78ba0",
-  "notes": "매매 방식 체크박스에 상승전 눌림돌파 추가: 셋업 B 65점+가 다른 기법과 같은 신호 판정에 들어가고 기존 설정은 기본 체크(끄면 유지). 국면 필터·추격 차단·잡주 필터 그대로.",
-  "issued_at": "2026-12-18T09:30:31+00:00",
+  "kr_version": "v1.8.14",
+  "us_version": "v2.7.8-us",
+  "published_at": "2026-12-19",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.14-v2.7.8-us.zip.b64",
+  "sha256": "177f3b2075d0d9b962ee402780eaa7c685842d510d458ee10622e9353494e3f5",
+  "notes": "잔여 종목 슬롯 제외: 2차 분할매도 완료 잔여(약 30%)는 최대 보유 종목 수에서 제외하고 신규 종목을 채운다. 1차 매도만 된 종목은 활성 포함. 현금 상한(활성 총 한도+잔여 평가액)·국면·하루 제한·추격/잡주 필터 유지, 화면에 활성/잔여 구분 표시.",
+  "issued_at": "2026-12-18T17:06:43+00:00",
   "expires_at": "2027-03-18T09:30:31+00:00",
   "signature_alg": "ed25519",
-  "signature": "tx5AjL2cR3CAYHRYiuvARppG0k2HFPT8Le875yuoZ+0srBhjYPLqnfBRGHMLI5KueL/Ev3XTHRMDywZw6xriAQ=="
+  "signature": "Jl/ecCC3rAZJJMlzXuM0UqzqPgASzGp4KdnbW2070IRegV7jdyLGCqIi7G8SaIjwWje4Xs6vrJ/mL2TBdIFsBw=="
 }
