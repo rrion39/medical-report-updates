@@ -1,8 +1,8 @@
 {
- "kr_version": "v1.8.7",
- "us_version": "v2.7.7-us",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.7-v2.7.7-us.zip.b64",
- "sha256": "64094ed2e91a70318704f1a0bbafb1c82bcbe76c330e88b86dbd25fc92252d9e",
- "notes": "상승전 재돌파 매수타점 대조 실증 추가: 실제 매수 기준가(주문 직전 현재가)·신호 종가·다음날 시가를 코호트로 대조 기록하고, 같은 다음날 시가로 S1 기본·S2 늦은분할 잔여장기·S4 목표없음 트레일링 세 가상 슬리브를 완성 일봉 판정으로 돌립니다. 실제 모의 주문·점수·손절 로직은 바꾸지 않았습니다.",
- "published_at": "2026-12-18"
+  "kr_version": "v1.8.8",
+  "us_version": "v2.7.7-us",
+  "published_at": "2026-12-18",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.8-v2.7.7-us.zip.b64",
+  "sha256": "553488e0154fb1da7ec30c9543ee4bc76971375aa95a0b04adb5691ffefe8892",
+  "notes": "보안 강화: 업데이트 주소 허용목록·zip 폭탄/중복/링크 거부, 로컬 브리지 Host 검사·본문 제한, 휴대폰 화면 이스케이프·CSP·세션 12시간, 대시보드 URL 우회 차단. 매매 로직 변경 없음."
 }
