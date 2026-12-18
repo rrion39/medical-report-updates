@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.12",
+  "kr_version": "v1.8.13",
   "us_version": "v2.7.7-us",
   "published_at": "2026-12-18",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.12-v2.7.7-us.zip.b64",
-  "sha256": "68b4050a6534b61a97c4c5d35a525dac28d8f84856833bc7ad35868c3d175197",
-  "notes": "가상 보유 표 수익률·평가손익을 종목명 바로 옆으로 이동, 수익 빨강·손실 파랑, 평균 수익률·평가손익 합계·손절기준 열·가로 스크롤 추가. 실제 모의 주문·점수·손절 로직 변경 없음.",
-  "issued_at": "2026-12-18T09:25:43+00:00",
-  "expires_at": "2027-03-18T09:25:43+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.13-v2.7.7-us.zip.b64",
+  "sha256": "045b87292be22c15a31cd3987f19900914502f428bde1221ce126ba81da78ba0",
+  "notes": "매매 방식 체크박스에 상승전 눌림돌파 추가: 셋업 B 65점+가 다른 기법과 같은 신호 판정에 들어가고 기존 설정은 기본 체크(끄면 유지). 국면 필터·추격 차단·잡주 필터 그대로.",
+  "issued_at": "2026-12-18T09:30:31+00:00",
+  "expires_at": "2027-03-18T09:30:31+00:00",
   "signature_alg": "ed25519",
-  "signature": "1cXnHyYGb7stDEJEdXeLDc9sjvMghcrahiWfZjUNgtkUN5m6/F68Y3vSuDUU8JkV85iqdsRFHwGCxNjqdjmVCA=="
+  "signature": "tx5AjL2cR3CAYHRYiuvARppG0k2HFPT8Le875yuoZ+0srBhjYPLqnfBRGHMLI5KueL/Ev3XTHRMDywZw6xriAQ=="
 }
