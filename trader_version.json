@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.10",
+  "kr_version": "v1.8.11",
   "us_version": "v2.7.7-us",
   "published_at": "2026-12-18",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.10-v2.7.7-us.zip.b64",
-  "sha256": "3b4d0b9cd1c2afeb487b413893f5fba719a428585164ec9751ba12d0503ab004",
-  "notes": "삼미금속형 바닥 박스+전일 거래량 선행 재돌파 가상 슬리브 4개(엄격/완화 x 기준/가짜돌파 대응) 기록 전용 추가. 실제 모의 주문·점수 변경 없음.",
-  "issued_at": "2026-12-18T07:57:10+00:00",
-  "expires_at": "2027-03-18T07:57:10+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.11-v2.7.7-us.zip.b64",
+  "sha256": "dbdc33a765d4f57c77741a9f3f85e5592203e0c3376ed5d5ad6d39ac31c39607",
+  "notes": "상승전 눌림돌파 B 중점 테스트 가상 슬리브 분리(전체/65점+/80점+/국면ON/국면OFF, A 바닥반전 비교). 국면 OFF·문턱과 무관하게 가상 기록. 실제 모의 주문·점수 변경 없음.",
+  "issued_at": "2026-12-18T09:23:07+00:00",
+  "expires_at": "2027-03-18T09:23:07+00:00",
   "signature_alg": "ed25519",
-  "signature": "SBjEkLwZJOn1HdegP4oFo4P2d/vt33KkLGXk60b6LJzv6zlWLBZMcN+BvhhvmjQJQdg17OEaTHXKkFTzJCYqAA=="
+  "signature": "RDMRRdngo76qtaj+7mdkbCN33saQ07sWN+fsAPpGNvyU07WwPeayRE12TkEPbex5q0Tjp3HMYrhxpTlsE7OdDw=="
 }
