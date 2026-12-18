@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.17",
+  "kr_version": "v1.8.18",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.17-v2.7.9-us.zip.b64",
-  "sha256": "44ccd0cec4bbc0e4d7dc4ffa82af8d1027aa0eae59b924f911d06bcdbc09f539",
-  "notes": "손절 구간/2차매수 대기 분류: 2차매수 대기 종목은 장중 하드손절 -10% 제외(구간 하단 -18%·손절선 이탈 시 손절 구간 전환, 지지선 종가 손절 유지), 보유 표에 분류·2차매수가 표시. 2차 매수는 쌍바닥·양봉·거래량·RSI·MACD 중 1개 이상 반등 신호 확인 게이트 통과 시 실행. 미장 표시 분류만 추가(구간 하단 손절 기존 유지).",
-  "issued_at": "2026-12-18T17:38:35+00:00",
-  "expires_at": "2027-03-18T17:38:35+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.18-v2.7.9-us.zip.b64",
+  "sha256": "10b17eb2aa29999e3f869982fa667057b38ec0fd1c19593bc4faf44e4a47f087",
+  "notes": "투진사 오할선 게이트: 직전 상승 구간 50% 되돌림 가격선(영상 전사 00:36) 계산·표시, 2차 구간(-12~-18%)과 겹치면 우선 표시, 오할선 종가 이탈+반등 신호 없음이면 2차 보류·손절 구간 분류. 반등 신호에 거래량 감소 후 5일선 회복 양봉 추가. 7할은 영상에서 확인되지 않아 규칙 미적용(미확인 명시). 미장 무변경.",
+  "issued_at": "2026-12-18T17:49:15+00:00",
+  "expires_at": "2027-03-18T17:49:15+00:00",
   "signature_alg": "ed25519",
-  "signature": "KAaDjX9aJklaRFIW4M5pTvOdFaykF+xXdrohWwajeE7KSm7vE7AGGPYeeUjPctFB4FwPjl66tmP2Fyj7eoIvBg=="
+  "signature": "mi06qmeuj1PgdzDSqaQbeuLKoJf2aoGNbHDQgPf/UL2Xf0AKW1ZshLOGr1JxAUFfKYJs3x3oqAddlI72YyLFAg=="
 }
