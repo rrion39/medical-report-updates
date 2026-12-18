@@ -1,8 +1,8 @@
 {
- "kr_version": "v1.8.6",
+ "kr_version": "v1.8.7",
  "us_version": "v2.7.7-us",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.6-v2.7.7-us.zip.b64",
- "sha256": "33986c197b628ace157ccbf50c4bae380327460a995cd76f0d2d17be55963c12",
- "notes": "자동매매 대시보드 자동 연결 추가: 국장·미장 보유·평단·손익·가상 슬리브 통계를 키·계좌번호·로그 제외하고 dashboard_data.json으로 자동 갱신합니다. 대시보드 수신 URL(https)을 넣으면 같은 자료를 토큰 헤더와 함께 전송하고, 비어 있으면 외부 전송 없이 파일만 만듭니다. 주문·점수·손절 로직은 바꾸지 않았습니다.",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.7-v2.7.7-us.zip.b64",
+ "sha256": "64094ed2e91a70318704f1a0bbafb1c82bcbe76c330e88b86dbd25fc92252d9e",
+ "notes": "상승전 재돌파 매수타점 대조 실증 추가: 실제 매수 기준가(주문 직전 현재가)·신호 종가·다음날 시가를 코호트로 대조 기록하고, 같은 다음날 시가로 S1 기본·S2 늦은분할 잔여장기·S4 목표없음 트레일링 세 가상 슬리브를 완성 일봉 판정으로 돌립니다. 실제 모의 주문·점수·손절 로직은 바꾸지 않았습니다.",
  "published_at": "2026-12-18"
 }
