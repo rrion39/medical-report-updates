@@ -1,8 +1,8 @@
 {
-  "kr_version": "v1.8.2",
+  "kr_version": "v1.8.3",
   "us_version": "v2.7.6-us",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.2-v2.7.6-us.zip.b64",
-  "sha256": "d4fbc91ff84bd088998b17ab687db033e83da23d91521f39e55ef43e0eee4600",
-  "notes": "가상 슬리브 최대 축적: 전체 동시 300종목·가상자본 10억원, 기법별 슬리브는 하루 제한 없이 문턱 통과 신호 전부를 기법마다 기록(기법마다 동시 300종목). 보유 가격 갱신은 이미 받은 가격 재사용+점검마다 최대 12종목 순환 조회로 호출 폭주 방지. 실제 모의 주문·점수·손절 변경 없음.",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.3-v2.7.6-us.zip.b64",
+  "sha256": "cbcbcd0b7980dfff7a808f98acefcddd34eeacefe3e4ac2777febeeee58ba47e",
+  "notes": "가상 슬리브 평단·손익·통계 표시: 전용 창 보유 표에 평단·매입금액·평가금액·평가손익(전체/기법별), 통계 탭에 승/패·승률·실현/평가/합계손익·기대손익·PF·평균 이익/손실·최고/최악·평균 보유·청산 사유 추가. 메인·휴대폰에도 평가/실현/합계손익 표시. 실제 모의 주문·점수·손절 변경 없음.",
   "published_at": "2026-12-18"
 }
