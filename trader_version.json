@@ -1,8 +1,8 @@
 {
- "kr_version": "v1.8.5",
- "us_version": "v2.7.6-us",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.5-v2.7.6-us.zip.b64",
- "sha256": "638b75e655fab33688f1f5012deed92369a85138ab41658cfb34fdf84e3ee1b1",
- "notes": "급등 코호트 가상 슬리브 전용 추가: 당일 +15% 이상(상한가 근사 +29% 포함) 종목을 코호트로 등록해 한 달 추적하고 다음날 시가·상한가 다음날 시가·눌림 재돌파·가짜돌파 대응 네 슬리브로 기록만 합니다. 시총 500억~3,000억 소형주는 가상 전용 순환 스캔으로만 봅니다. 실제 모의 주문·점수·가산·추격 차단·잡주 필터 변경 없음. 백테스트 기대값 미확정이라 기록만 쌓습니다.",
+ "kr_version": "v1.8.6",
+ "us_version": "v2.7.7-us",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.6-v2.7.7-us.zip.b64",
+ "sha256": "33986c197b628ace157ccbf50c4bae380327460a995cd76f0d2d17be55963c12",
+ "notes": "자동매매 대시보드 자동 연결 추가: 국장·미장 보유·평단·손익·가상 슬리브 통계를 키·계좌번호·로그 제외하고 dashboard_data.json으로 자동 갱신합니다. 대시보드 수신 URL(https)을 넣으면 같은 자료를 토큰 헤더와 함께 전송하고, 비어 있으면 외부 전송 없이 파일만 만듭니다. 주문·점수·손절 로직은 바꾸지 않았습니다.",
  "published_at": "2026-12-18"
 }
