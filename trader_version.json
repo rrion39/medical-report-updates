@@ -1,12 +1,12 @@
 {
- "kr_version": "v1.8.26",
+ "kr_version": "v1.8.27",
  "us_version": "v2.7.9-us",
  "published_at": "2026-12-19",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.26-v2.7.9-us.zip.b64",
- "sha256": "a352776b0cc5eb4c5542ef835c59ffb33e10852a36a176b7ca526348da01be36",
- "notes": "승률 기법 가상 최대 적재: 단테·바닥수급·쌍바닥·패트릭 박스 하단 등 기존 기법 전체를 선택·문턱·국면과 무관하게 가상 슬리브에만 기록, 두 달 감시와 청산 R/손익비/기대값 기록. 실제 모의 주문·점수 무변경.",
- "issued_at": "2026-12-19T04:21:25+00:00",
- "expires_at": "2027-03-19T04:21:25+00:00",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.27-v2.7.9-us.zip.b64",
+ "sha256": "04b61e22f9d497a7ec080cf9bb2a1d97068078386dfe70b7e26d6e9972755a5a",
+ "notes": "하락 종목 재발 방지 가드: 국면 OFF/주의 신규 진입 축소, MA20 과열·급등 당일 고점 진입 차단, 확인 신호 필수, 가상 슬리브 차단 태그 기록. 미장 무변경.",
+ "issued_at": "2026-12-19T04:27:20+00:00",
+ "expires_at": "2027-03-19T04:27:20+00:00",
  "signature_alg": "ed25519",
- "signature": "Zp9Kd0Hw8POLQs4/QZe6pYwZr3lZ6mkWOerTBb1OS0tbs56i15vshbEd167QRZ/v3QTq9MDLmaptVYBEoimQAg=="
+ "signature": "Mg+4BOI/0I5/k9k9pQU+LQF1ACMXbvRhKAM/lDyvRUIs+HdUeI4gpEz097ZBDfuvCM3Dq/N2ML06J6gebZTGCQ=="
 }
