@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.23",
+  "kr_version": "v1.8.24",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.23-v2.7.9-us.zip.b64",
-  "sha256": "3439c3cd7a7ede067308074bd380e09558d563a5618000e4578057cfd29cd903",
-  "notes": "가상 슬리브 최대 적재: 오칠존 전체 슬리브(확인·먹거리 게이트 무관 전부 기록, 엄격 슬리브 병행), E6 재돌파 near 가상 슬리브 신규(눌림 저점 손절 기록, 기준봉/상한가 태그만), 국면 OFF에서도 가상 적재, 두 달 감시 확장. 실제 주문·점수 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T03:57:12+00:00",
-  "expires_at": "2027-03-19T03:57:12+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.24-v2.7.9-us.zip.b64",
+  "sha256": "fc929d0b741afe9e5c5380c5a1aef020d94bb1b43117bf6d2f4466bbb7fb7ecf",
+  "notes": "하락장 감지기 표시·기록: breadth120·지수60일선·20일수익률·변동성·상하한가·거래대금 0~100 위험점수와 정상/주의/하락장/패닉 단계를 국면 줄에 표시하고 로그에 남긴다. 진입 차단은 기존 국면 OFF 유지, 감지기는 경고용. 미장 무변경.",
+  "issued_at": "2026-12-19T03:58:58+00:00",
+  "expires_at": "2027-03-19T03:58:58+00:00",
   "signature_alg": "ed25519",
-  "signature": "lKaVd8VGqnUZ1kJRtLX4Qf80VAtof7uJSzXsW6NvSmx6ce8S8EFPwAE4DpunyNKbhGh+BCglWo6U3n1mUVWBCQ=="
+  "signature": "sPkqr+d8kO5C+e0IfHcl2CwKY2gaj2hhB/3oUwitteUDmXLzJGuc63FJ/jgUWHCr+bEz2OjEWpF4Ys/+OsGBCg=="
 }
