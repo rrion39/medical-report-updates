@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.36",
+  "kr_version": "v1.8.37",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-20",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.36-v2.7.9-us.zip.b64",
-  "sha256": "c8cf3373312dff35c148535a1cec13f348e7aaf9bf9a3ff093dc5530653a27a8",
-  "notes": "공통군 매물대 두드림 2달 가상 실증: 두드림 돌파, 안닿음×밑터치 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T17:49:20.003737+00:00",
-  "expires_at": "2027-03-18T17:49:20.003737+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.37-v2.7.9-us.zip.b64",
+  "sha256": "c9cec7de80e1f158677a44a7e6fe7c42c4a1c74fc80457ba3b855bfb9c62bb03",
+  "notes": "국장 분할 매도 변경: +5% 원래 수량 30%·+10% 원래 수량 35%(남은 70%의 절반), 나머지 약 35% 자율 잔여 보유. 잔여 고점 꺾임 트림 기본 비활성화(조절창 재활성 가능), 추세 꺾임 전량 매도 유지. 옛 기본값 설정만 1회 자동 전환, 직접 바꾼 값 보존. 가상 슬리브 청산(-7/+15/20)과 미장 무변경.",
+  "issued_at": "2026-12-19T19:21:47+00:00",
+  "expires_at": "2027-03-19T19:21:47+00:00",
   "signature_alg": "ed25519",
-  "signature": "RoRvskQ2fysvQ/A2UpLcW+0FaySDq039ZqtzaDaSQkXdwhKO22oI4HyzLVRCVoheSmiBF76B/MGsY6zkijFPDA=="
+  "signature": "sIijROagPmPOCKP9x/hYqfsWkbnOQ9T3jqNeXCAiuJELvdG70TYOoPEZNORM/Pzr0yP5/W5gCzRALlXTqS+GDg=="
 }
