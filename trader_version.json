@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.19",
+  "kr_version": "v1.8.20",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.19-v2.7.9-us.zip.b64",
-  "sha256": "c1616ba3ba185f60c8eac66227a71a4d69678d6249d60fe67a08f69baeaa9783",
-  "notes": "추천종목 현황 페이지 현재가 푸시: 장중 1분 간격 별도 스레드가 현황 페이지 활성 종목 현재가만 Cloudflare Worker에 전송. 쓰기 토큰은 설정에만 암호화 저장, 비어 있으면 건너뜀. 실패해도 자동매매 무영향. 미장 무변경.",
-  "issued_at": "2026-12-19T01:52:24+00:00",
-  "expires_at": "2027-03-19T01:52:24+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.20-v2.7.9-us.zip.b64",
+  "sha256": "ccb1a48dc7cf43fed9b1cbb1f2f1453ea2bd9baa33e421d63fabb8cc4cc00b6a",
+  "notes": "눌림 오칠존 기법 추가: 설정 체크박스(기본 켜짐, 단독 매수 금지·재보정 72/75점), 가상 슬리브 ohal57_zone/ohal57_rebreak 데이터 축적. 먹거리 15점 미만 제외, 실증 청산 100건 전 가산 비중 확대 금지.",
+  "issued_at": "2026-12-19T02:08:32+00:00",
+  "expires_at": "2027-03-19T02:08:32+00:00",
   "signature_alg": "ed25519",
-  "signature": "2y1xa5dnshdjWQLh4I4BcbSrL2H/QYngWOEjPQtqTGj2CNJEFcQHa9E+MJoDIzPtMSEU3KHE0GtbK1MtLDc+Bw=="
+  "signature": "EQTXZFw3AkQ7b7dkZY3gLWD2HtOw1XfbyXc4B+LDlfggp6N22rZMmd/m7kSKuYKz9iAIaeM21tL/7Dd0mw5wDw=="
 }
