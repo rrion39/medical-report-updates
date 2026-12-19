@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.33",
+  "kr_version": "v1.8.34",
   "us_version": "v2.7.9-us",
-  "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.33-v2.7.9-us.zip.b64",
-  "sha256": "79b22b211c753f0fa72d6b5453eb189875431da420b9beb485caf557d924ad42",
-  "notes": "고점 -7% trailing 청산 그림자 병행 기록: 기존 가상 청산(-7/+15/20일)은 그대로 두고 같은 가상 진입마다 trailing 청산일·수익률·고점을 그림자 원장으로 병행 기록해 실증. 분석 내보내기에 분리 집계 포함. 청산 구조 테스트에서 trailing 단독이 두 구간 모두 기준보다 나았으나 채택 근거 부족이라 실제 모의 주문·점수·임계값 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T13:46:06+00:00",
-  "expires_at": "2027-03-19T13:46:06+00:00",
+  "published_at": "2026-12-20",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.34-v2.7.9-us.zip.b64",
+  "sha256": "d2bc27d519e9deebef61d3e84696f23ef9180e37ec699eb0c58e5bd898761b1b",
+  "notes": "버릴 후보 15종 2달 가상 실증: 기존 슬리브 매핑 + Setup-Trigger·매집+수축·후발 확장668·+5% 분할익절·224돌파·기준봉 추격/눌림 전용 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T16:07:16+00:00",
+  "expires_at": "2027-03-19T16:07:16+00:00",
   "signature_alg": "ed25519",
-  "signature": "yh9wZ3oDtV9YbsAq9RQj7vE8Psn+4prvtexYX5/2wXMVFSmILbCj/Zue0H85XCB1g6VkL7dfXF9Ujaxf2u95Ag=="
+  "signature": "TR0fvrH/1aUwKODz5bRf94TwCftL0SXIdHkQEW+17kjhcCsiSBI+b5vDkm33pCnrYx9e18uh0nyPPlv2MIJiDQ=="
 }
