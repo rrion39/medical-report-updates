@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.30",
+  "kr_version": "v1.8.31",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.30-v2.7.9-us.zip.b64",
-  "sha256": "4869f7497e3c25bec0e951629e553a0b79d82a1f4b8a7f1eff950bf2a57ede9d",
-  "notes": "시초가 칼손절: 수축·모양 슬리브와 같은 진입의 그림자 슬리브(진입 다음날부터 현재가<당일 시초가면 가상 청산) 병행 기록, 실제 모의 주문에는 기본 꺼짐 체크박스 옵션으로만 추가. 백테스트 PF 하락·부분집합 악화로 기본 적용 안 함. 미장 무변경.",
-  "issued_at": "2026-12-19T06:32:15+00:00",
-  "expires_at": "2027-03-19T06:32:15+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.31-v2.7.9-us.zip.b64",
+  "sha256": "22d141a74f2db5dde8dd57dd05ad1befa2b5f8646eb40dd3c7aba32250e8bec7",
+  "notes": "RSI+MACD+이평선+스토캐스틱+수축 조합 가상 슬리브: RSI 40~64 상승 전환·MACD>0·MACD>Signal·MA5>MA20·스토캐스틱 Slow %K<%D·거래량·변동폭 수축 5개 전부 충족만 가상 슬리브에 기록해 두 달 감시. 백테스트 기대값 음수라 실제 모의 주문·점수 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T07:16:16+00:00",
+  "expires_at": "2027-03-19T07:16:16+00:00",
   "signature_alg": "ed25519",
-  "signature": "o87F8gCAaDJrp7qyk+YDAmwC9NsqRojjDT0Rbw0ArcJtzES3TBheIv4dT/6b0j6JxUb6REECOeyF/PCskRUmAw=="
+  "signature": "X6Kiyhk5gTpxHB+TwzyOMwMaBOYykb1giEbnF6a1Iteofb+MLgc9jUN+dYzA9HJc6TJPqgQKcpu4d6KwhOZrBg=="
 }
