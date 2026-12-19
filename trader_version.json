@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.21",
+  "kr_version": "v1.8.22",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.21-v2.7.9-us.zip.b64",
-  "sha256": "f9f914f69e15e5f226a6c433a6cf7de436b97584357f0e8e39803b372faeb3ea",
-  "notes": "양봉정리 선별 추가: 상한가/15%+ 양봉 인벤토리 최근20거래일 수집, 눌림 오칠존 기준봉 가산(+3)/상한가 이력(+4)/기준봉 없음 감점(-3, 제외 아님), 가상 슬리브 기준봉 구분 기록, 화면 인벤토리 표시.",
-  "issued_at": "2026-12-19T03:03:57.651249+00:00",
-  "expires_at": "2027-03-19T03:03:57.651249+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.22-v2.7.9-us.zip.b64",
+  "sha256": "e06e7fda1d90e71314cf5e1d9095557cdd59931344a378f42367afe1004fbae1",
+  "notes": "눌림 오칠존 두 달 감시: 가상 슬리브 청산 후에도 40평일 고점/저점 추적, 양봉 인벤토리 40거래일, 오칠존 슬롯 보장(대기열 우선+마지막 슬롯/하루 자리 예약, 14:30 해제, 안전장치 유지).",
+  "issued_at": "2026-12-19T03:10:52.260841+00:00",
+  "expires_at": "2027-03-19T03:10:52.260841+00:00",
   "signature_alg": "ed25519",
-  "signature": "mONQV1P4TB9dhGznxrlDwtmu6RbouAlJuOcvm5caO7QogqJQFOZs30hGWVgcaufrwZX7+AwSa8YXH7nf4GkDAQ=="
+  "signature": "PtweV1d1OcwCI3J4RI3kudAyvYZpFEBnhDstkgIW10YR2zFzVfnkfH5CpAW7Rx8YeRD6A5ohc9FpwOOQwdxNCQ=="
 }
