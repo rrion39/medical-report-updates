@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.37",
+  "kr_version": "v1.8.38",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-20",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.37-v2.7.9-us.zip.b64",
-  "sha256": "c9cec7de80e1f158677a44a7e6fe7c42c4a1c74fc80457ba3b855bfb9c62bb03",
-  "notes": "국장 분할 매도 변경: +5% 원래 수량 30%·+10% 원래 수량 35%(남은 70%의 절반), 나머지 약 35% 자율 잔여 보유. 잔여 고점 꺾임 트림 기본 비활성화(조절창 재활성 가능), 추세 꺾임 전량 매도 유지. 옛 기본값 설정만 1회 자동 전환, 직접 바꾼 값 보존. 가상 슬리브 청산(-7/+15/20)과 미장 무변경.",
-  "issued_at": "2026-12-19T19:21:47+00:00",
-  "expires_at": "2027-03-19T19:21:47+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.38-v2.7.9-us.zip.b64",
+  "sha256": "a94e2c187d29e4a6fc9258f2390740ca2ae0438361a56c4d04c03127838f9096",
+  "notes": "PZ3 패턴존3% 사팔+늦은분할 가상 슬리브 2달 실증 편입 (승률 39.04%·손익비 1.383·PF 0.886, 가상 전용, 실제 주문·점수·분할매도 무변경)",
+  "issued_at": "2026-12-19T19:51:16+00:00",
+  "expires_at": "2027-03-19T19:51:16+00:00",
   "signature_alg": "ed25519",
-  "signature": "sIijROagPmPOCKP9x/hYqfsWkbnOQ9T3jqNeXCAiuJELvdG70TYOoPEZNORM/Pzr0yP5/W5gCzRALlXTqS+GDg=="
+  "signature": "8wHGK79HJ3yq8CyrwSkMQb4B8aZZT695dsaiodXyBE9jrJCYKkWhdYM1Zj2ysSZXDcBM7FDPbzDDP6XlWUtMDA=="
 }
