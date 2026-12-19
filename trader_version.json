@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.20",
+  "kr_version": "v1.8.21",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.20-v2.7.9-us.zip.b64",
-  "sha256": "ccb1a48dc7cf43fed9b1cbb1f2f1453ea2bd9baa33e421d63fabb8cc4cc00b6a",
-  "notes": "눌림 오칠존 기법 추가: 설정 체크박스(기본 켜짐, 단독 매수 금지·재보정 72/75점), 가상 슬리브 ohal57_zone/ohal57_rebreak 데이터 축적. 먹거리 15점 미만 제외, 실증 청산 100건 전 가산 비중 확대 금지.",
-  "issued_at": "2026-12-19T02:08:32+00:00",
-  "expires_at": "2027-03-19T02:08:32+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.21-v2.7.9-us.zip.b64",
+  "sha256": "f9f914f69e15e5f226a6c433a6cf7de436b97584357f0e8e39803b372faeb3ea",
+  "notes": "양봉정리 선별 추가: 상한가/15%+ 양봉 인벤토리 최근20거래일 수집, 눌림 오칠존 기준봉 가산(+3)/상한가 이력(+4)/기준봉 없음 감점(-3, 제외 아님), 가상 슬리브 기준봉 구분 기록, 화면 인벤토리 표시.",
+  "issued_at": "2026-12-19T03:03:57.651249+00:00",
+  "expires_at": "2027-03-19T03:03:57.651249+00:00",
   "signature_alg": "ed25519",
-  "signature": "EQTXZFw3AkQ7b7dkZY3gLWD2HtOw1XfbyXc4B+LDlfggp6N22rZMmd/m7kSKuYKz9iAIaeM21tL/7Dd0mw5wDw=="
+  "signature": "mONQV1P4TB9dhGznxrlDwtmu6RbouAlJuOcvm5caO7QogqJQFOZs30hGWVgcaufrwZX7+AwSa8YXH7nf4GkDAQ=="
 }
