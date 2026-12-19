@@ -4,11 +4,11 @@
   "message": "",
   "user_version": "1.4.9",
   "user_download_url": "https://github.com/rrion39/medical-report-updates/releases/download/v1.4.9/MedicalReportApp-update.zip",
-  "admin_version": "1.6.2",
-  "admin_download_url": "https://github.com/rrion39/medical-report-updates/releases/download/v1.6.2/MedicalReportApp-update.zip",
-  "admin_sha256": "56c2558449cd75d9428c5e215c4d4cd362d05c0151cd20f5a8fd2285aaae90d8",
-  "issued_at": "2026-12-18T09:25:12+00:00",
-  "expires_at": "2027-03-18T09:25:12+00:00",
+  "admin_version": "1.6.4",
+  "admin_download_url": "https://github.com/rrion39/medical-report-updates/releases/download/v1.6.4/MedicalReportApp-update.zip",
+  "admin_sha256": "226234a447c8baf065952a991739ec304aa26c0f386925d8cc37ecce97530015",
+  "issued_at": "2026-12-19T00:42:17+00:00",
+  "expires_at": "2027-03-19T00:42:17+00:00",
   "signature_alg": "ed25519",
-  "signature": "z10by1S6vlp10KBH7TZAOxWuVuFivn4CyYxSLuUE74XCDZHgvA/viitd6GYVYIhHIuQGSqx/sXao96dNBcyCDw=="
+  "signature": "w7MhsuZXdpm801JJnBYfEKZXqmHkU9mjMurj1KF20DVedWBWVCWxJxavHQdxofjfkwSHf0gmIijMEHOoAt5zAA=="
 }
