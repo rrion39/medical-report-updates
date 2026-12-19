@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.18",
+  "kr_version": "v1.8.19",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.18-v2.7.9-us.zip.b64",
-  "sha256": "10b17eb2aa29999e3f869982fa667057b38ec0fd1c19593bc4faf44e4a47f087",
-  "notes": "투진사 오할선 게이트: 직전 상승 구간 50% 되돌림 가격선(영상 전사 00:36) 계산·표시, 2차 구간(-12~-18%)과 겹치면 우선 표시, 오할선 종가 이탈+반등 신호 없음이면 2차 보류·손절 구간 분류. 반등 신호에 거래량 감소 후 5일선 회복 양봉 추가. 7할은 영상에서 확인되지 않아 규칙 미적용(미확인 명시). 미장 무변경.",
-  "issued_at": "2026-12-18T17:49:15+00:00",
-  "expires_at": "2027-03-18T17:49:15+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.19-v2.7.9-us.zip.b64",
+  "sha256": "c1616ba3ba185f60c8eac66227a71a4d69678d6249d60fe67a08f69baeaa9783",
+  "notes": "추천종목 현황 페이지 현재가 푸시: 장중 1분 간격 별도 스레드가 현황 페이지 활성 종목 현재가만 Cloudflare Worker에 전송. 쓰기 토큰은 설정에만 암호화 저장, 비어 있으면 건너뜀. 실패해도 자동매매 무영향. 미장 무변경.",
+  "issued_at": "2026-12-19T01:52:24+00:00",
+  "expires_at": "2027-03-19T01:52:24+00:00",
   "signature_alg": "ed25519",
-  "signature": "mi06qmeuj1PgdzDSqaQbeuLKoJf2aoGNbHDQgPf/UL2Xf0AKW1ZshLOGr1JxAUFfKYJs3x3oqAddlI72YyLFAg=="
+  "signature": "2y1xa5dnshdjWQLh4I4BcbSrL2H/QYngWOEjPQtqTGj2CNJEFcQHa9E+MJoDIzPtMSEU3KHE0GtbK1MtLDc+Bw=="
 }
