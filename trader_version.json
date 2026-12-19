@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.35",
+  "kr_version": "v1.8.36",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-20",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.35-v2.7.9-us.zip.b64",
-  "sha256": "2dcaa00380149bdeb4a5f6a2034715aa66f9e434fd99a110da3df36aaf6322ef",
-  "notes": "테마+상승전 모양 공통군 2달 가상 실증: theme_shape_common, +MA20 닿지 않음, +MA5·20 둘 다 닿지 않음 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T17:27:58.586296+00:00",
-  "expires_at": "2027-03-19T17:27:58.586296+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.36-v2.7.9-us.zip.b64",
+  "sha256": "c8cf3373312dff35c148535a1cec13f348e7aaf9bf9a3ff093dc5530653a27a8",
+  "notes": "공통군 매물대 두드림 2달 가상 실증: 두드림 돌파, 안닿음×밑터치 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T17:49:20.003737+00:00",
+  "expires_at": "2027-03-18T17:49:20.003737+00:00",
   "signature_alg": "ed25519",
-  "signature": "t5UHSd8nQw4yaNtsdbwW2EeQQ/ej5H7XqAH80mDvXa7rgWaB1P2xub8LQF3NIWYIxA742YsRztxsY4f4yfRqBw=="
+  "signature": "RoRvskQ2fysvQ/A2UpLcW+0FaySDq039ZqtzaDaSQkXdwhKO22oI4HyzLVRCVoheSmiBF76B/MGsY6zkijFPDA=="
 }
