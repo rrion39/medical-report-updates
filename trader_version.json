@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.25",
-  "us_version": "v2.7.9-us",
-  "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.25-v2.7.9-us.zip.b64",
-  "sha256": "642cdf8d3898d568008a9f018327bb248d3fbb7a33ea4ed47f685da036c165fa",
-  "notes": "하락장 감지기 3축 분리: 추세/공포/외부(미국 전일 나스닥·SOXX·VIX·달러·금리·환율·유가·금·구리) 축 점수와 히스테리시스+연속일수 확정 단계를 표시·기록. 진입 차단은 기존 국면 OFF 유지, 감지기는 경고·사이징 참고용. 미장 무변경.",
-  "issued_at": "2026-12-19T04:10:54+00:00",
-  "expires_at": "2027-03-19T04:10:54+00:00",
-  "signature_alg": "ed25519",
-  "signature": "NUa/zLB8LKNRpalLo/2AzD55wX6JUdxLgFfbCFhe+LerWW/+fuUFecQ32S7I+e7s/sce21lWoBKhRoSZJvXRAw=="
+ "kr_version": "v1.8.26",
+ "us_version": "v2.7.9-us",
+ "published_at": "2026-12-19",
+ "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.26-v2.7.9-us.zip.b64",
+ "sha256": "a352776b0cc5eb4c5542ef835c59ffb33e10852a36a176b7ca526348da01be36",
+ "notes": "승률 기법 가상 최대 적재: 단테·바닥수급·쌍바닥·패트릭 박스 하단 등 기존 기법 전체를 선택·문턱·국면과 무관하게 가상 슬리브에만 기록, 두 달 감시와 청산 R/손익비/기대값 기록. 실제 모의 주문·점수 무변경.",
+ "issued_at": "2026-12-19T04:21:25+00:00",
+ "expires_at": "2027-03-19T04:21:25+00:00",
+ "signature_alg": "ed25519",
+ "signature": "Zp9Kd0Hw8POLQs4/QZe6pYwZr3lZ6mkWOerTBb1OS0tbs56i15vshbEd167QRZ/v3QTq9MDLmaptVYBEoimQAg=="
 }
