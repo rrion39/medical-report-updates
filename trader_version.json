@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.31",
+  "kr_version": "v1.8.32",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.31-v2.7.9-us.zip.b64",
-  "sha256": "22d141a74f2db5dde8dd57dd05ad1befa2b5f8646eb40dd3c7aba32250e8bec7",
-  "notes": "RSI+MACD+이평선+스토캐스틱+수축 조합 가상 슬리브: RSI 40~64 상승 전환·MACD>0·MACD>Signal·MA5>MA20·스토캐스틱 Slow %K<%D·거래량·변동폭 수축 5개 전부 충족만 가상 슬리브에 기록해 두 달 감시. 백테스트 기대값 음수라 실제 모의 주문·점수 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T07:16:16+00:00",
-  "expires_at": "2027-03-19T07:16:16+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.32-v2.7.9-us.zip.b64",
+  "sha256": "8e86a20f033193db0b52786a2e18db8c6f89fdc1f06d803ded113de6d99ba1c7",
+  "notes": "후발 순환주 가상 슬리브: 테마 대장주(+15% 이상) 이벤트 후 D+1~D+3 같은 테마 압축 종목(Vol5/20·ATR5/20 0.85 이하, 거래대금 20일 평균 30억 이상, 이미 +5% 이상 오른 종목 제외)을 가상 슬리브에 기록해 두 달 감시. 테마 21개·122종목 순환 스캔 추가, 테마 분류는 2026-12-19 현재 시점 기준. 백테스트 기대값 양수였으나 사전 판정 기준 미달이라 실제 모의 주문·점수 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T08:46:26+00:00",
+  "expires_at": "2027-03-19T08:46:26+00:00",
   "signature_alg": "ed25519",
-  "signature": "X6Kiyhk5gTpxHB+TwzyOMwMaBOYykb1giEbnF6a1Iteofb+MLgc9jUN+dYzA9HJc6TJPqgQKcpu4d6KwhOZrBg=="
+  "signature": "B3f5bMZhFsAzb8tvB9gAMHhagbnObYnxCaQpaNpetDSva5lJ4q3ix0gK1vuPMeC/U+X/djekMkSASb35zJeECg=="
 }
