@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.28",
+  "kr_version": "v1.8.29",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.28-v2.7.9-us.zip.b64",
-  "sha256": "056c7226d214daf7d0d8b518b9633cf3a380ccdc92922ae29e1ac6e79e1a89ff",
-  "notes": "수축·비과열 가상 슬리브: 거래량·변동폭 수축 + MA20 이격 +10% 미만 + 5일 상승률 +8% 미만 종목을 가상 슬리브에만 기록해 두 달 감시. 실제 모의 주문·점수 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T05:56:33+00:00",
-  "expires_at": "2027-03-19T05:56:33+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.29-v2.7.9-us.zip.b64",
+  "sha256": "55f9111a7bbeb40e0fef2d373063859962fc21bd35e19da907c17f6c20044d35",
+  "notes": "수축·모양 점수 지표 가상 슬리브: 차트 모양(A형 낙폭과대/B형 추세눌림)·거래량·변동폭 수축·RSI·이격·5일 상승률 100점 지표를 70점 이상 모양별·90점 이상 가상 슬리브에만 기록해 두 달 감시. 실제 모의 주문·점수 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T06:19:28+00:00",
+  "expires_at": "2027-03-19T06:19:28+00:00",
   "signature_alg": "ed25519",
-  "signature": "qot+9PrJ5+/fsKYc//Bi/32a7TciQ/AggE+W9ls7lHQqlDLmeB24ISeLNV5xYlkcJTuHeSLjmf497sOT00EiAg=="
+  "signature": "GH9q3AX9b8NPW8iJyfPOUZRFIE8rtUxmqKkLTpt9e+hG4ciiHGIIzDW7wj9HvYsi3D78K0r04ue+Led1biOJCg=="
 }
