@@ -1,12 +1,12 @@
 {
- "kr_version": "v1.8.27",
- "us_version": "v2.7.9-us",
- "published_at": "2026-12-19",
- "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.27-v2.7.9-us.zip.b64",
- "sha256": "04b61e22f9d497a7ec080cf9bb2a1d97068078386dfe70b7e26d6e9972755a5a",
- "notes": "하락 종목 재발 방지 가드: 국면 OFF/주의 신규 진입 축소, MA20 과열·급등 당일 고점 진입 차단, 확인 신호 필수, 가상 슬리브 차단 태그 기록. 미장 무변경.",
- "issued_at": "2026-12-19T04:27:20+00:00",
- "expires_at": "2027-03-19T04:27:20+00:00",
- "signature_alg": "ed25519",
- "signature": "Mg+4BOI/0I5/k9k9pQU+LQF1ACMXbvRhKAM/lDyvRUIs+HdUeI4gpEz097ZBDfuvCM3Dq/N2ML06J6gebZTGCQ=="
+  "kr_version": "v1.8.28",
+  "us_version": "v2.7.9-us",
+  "published_at": "2026-12-19",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.28-v2.7.9-us.zip.b64",
+  "sha256": "056c7226d214daf7d0d8b518b9633cf3a380ccdc92922ae29e1ac6e79e1a89ff",
+  "notes": "수축·비과열 가상 슬리브: 거래량·변동폭 수축 + MA20 이격 +10% 미만 + 5일 상승률 +8% 미만 종목을 가상 슬리브에만 기록해 두 달 감시. 실제 모의 주문·점수 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T05:56:33+00:00",
+  "expires_at": "2027-03-19T05:56:33+00:00",
+  "signature_alg": "ed25519",
+  "signature": "qot+9PrJ5+/fsKYc//Bi/32a7TciQ/AggE+W9ls7lHQqlDLmeB24ISeLNV5xYlkcJTuHeSLjmf497sOT00EiAg=="
 }
