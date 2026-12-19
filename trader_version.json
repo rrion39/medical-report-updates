@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.34",
+  "kr_version": "v1.8.35",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-20",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.34-v2.7.9-us.zip.b64",
-  "sha256": "d2bc27d519e9deebef61d3e84696f23ef9180e37ec699eb0c58e5bd898761b1b",
-  "notes": "버릴 후보 15종 2달 가상 실증: 기존 슬리브 매핑 + Setup-Trigger·매집+수축·후발 확장668·+5% 분할익절·224돌파·기준봉 추격/눌림 전용 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T16:07:16+00:00",
-  "expires_at": "2027-03-19T16:07:16+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.35-v2.7.9-us.zip.b64",
+  "sha256": "2dcaa00380149bdeb4a5f6a2034715aa66f9e434fd99a110da3df36aaf6322ef",
+  "notes": "테마+상승전 모양 공통군 2달 가상 실증: theme_shape_common, +MA20 닿지 않음, +MA5·20 둘 다 닿지 않음 슬리브 추가. 2027-02-20 종료 시 청산 30건 이상·PF 1.25 미만이면 버리는 판정 기준 기록. 실제 모의 주문·점수·문턱 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T17:27:58.586296+00:00",
+  "expires_at": "2027-03-19T17:27:58.586296+00:00",
   "signature_alg": "ed25519",
-  "signature": "TR0fvrH/1aUwKODz5bRf94TwCftL0SXIdHkQEW+17kjhcCsiSBI+b5vDkm33pCnrYx9e18uh0nyPPlv2MIJiDQ=="
+  "signature": "t5UHSd8nQw4yaNtsdbwW2EeQQ/ej5H7XqAH80mDvXa7rgWaB1P2xub8LQF3NIWYIxA742YsRztxsY4f4yfRqBw=="
 }
