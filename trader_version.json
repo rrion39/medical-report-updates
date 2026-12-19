@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.24",
+  "kr_version": "v1.8.25",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.24-v2.7.9-us.zip.b64",
-  "sha256": "fc929d0b741afe9e5c5380c5a1aef020d94bb1b43117bf6d2f4466bbb7fb7ecf",
-  "notes": "하락장 감지기 표시·기록: breadth120·지수60일선·20일수익률·변동성·상하한가·거래대금 0~100 위험점수와 정상/주의/하락장/패닉 단계를 국면 줄에 표시하고 로그에 남긴다. 진입 차단은 기존 국면 OFF 유지, 감지기는 경고용. 미장 무변경.",
-  "issued_at": "2026-12-19T03:58:58+00:00",
-  "expires_at": "2027-03-19T03:58:58+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.25-v2.7.9-us.zip.b64",
+  "sha256": "642cdf8d3898d568008a9f018327bb248d3fbb7a33ea4ed47f685da036c165fa",
+  "notes": "하락장 감지기 3축 분리: 추세/공포/외부(미국 전일 나스닥·SOXX·VIX·달러·금리·환율·유가·금·구리) 축 점수와 히스테리시스+연속일수 확정 단계를 표시·기록. 진입 차단은 기존 국면 OFF 유지, 감지기는 경고·사이징 참고용. 미장 무변경.",
+  "issued_at": "2026-12-19T04:10:54+00:00",
+  "expires_at": "2027-03-19T04:10:54+00:00",
   "signature_alg": "ed25519",
-  "signature": "sPkqr+d8kO5C+e0IfHcl2CwKY2gaj2hhB/3oUwitteUDmXLzJGuc63FJ/jgUWHCr+bEz2OjEWpF4Ys/+OsGBCg=="
+  "signature": "NUa/zLB8LKNRpalLo/2AzD55wX6JUdxLgFfbCFhe+LerWW/+fuUFecQ32S7I+e7s/sce21lWoBKhRoSZJvXRAw=="
 }
