@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.29",
+  "kr_version": "v1.8.30",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.29-v2.7.9-us.zip.b64",
-  "sha256": "55f9111a7bbeb40e0fef2d373063859962fc21bd35e19da907c17f6c20044d35",
-  "notes": "수축·모양 점수 지표 가상 슬리브: 차트 모양(A형 낙폭과대/B형 추세눌림)·거래량·변동폭 수축·RSI·이격·5일 상승률 100점 지표를 70점 이상 모양별·90점 이상 가상 슬리브에만 기록해 두 달 감시. 실제 모의 주문·점수 무변경. 미장 무변경.",
-  "issued_at": "2026-12-19T06:19:28+00:00",
-  "expires_at": "2027-03-19T06:19:28+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.30-v2.7.9-us.zip.b64",
+  "sha256": "4869f7497e3c25bec0e951629e553a0b79d82a1f4b8a7f1eff950bf2a57ede9d",
+  "notes": "시초가 칼손절: 수축·모양 슬리브와 같은 진입의 그림자 슬리브(진입 다음날부터 현재가<당일 시초가면 가상 청산) 병행 기록, 실제 모의 주문에는 기본 꺼짐 체크박스 옵션으로만 추가. 백테스트 PF 하락·부분집합 악화로 기본 적용 안 함. 미장 무변경.",
+  "issued_at": "2026-12-19T06:32:15+00:00",
+  "expires_at": "2027-03-19T06:32:15+00:00",
   "signature_alg": "ed25519",
-  "signature": "GH9q3AX9b8NPW8iJyfPOUZRFIE8rtUxmqKkLTpt9e+hG4ciiHGIIzDW7wj9HvYsi3D78K0r04ue+Led1biOJCg=="
+  "signature": "o87F8gCAaDJrp7qyk+YDAmwC9NsqRojjDT0Rbw0ArcJtzES3TBheIv4dT/6b0j6JxUb6REECOeyF/PCskRUmAw=="
 }
