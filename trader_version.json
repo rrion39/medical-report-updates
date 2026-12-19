@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.22",
+  "kr_version": "v1.8.23",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-19",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.22-v2.7.9-us.zip.b64",
-  "sha256": "e06e7fda1d90e71314cf5e1d9095557cdd59931344a378f42367afe1004fbae1",
-  "notes": "눌림 오칠존 두 달 감시: 가상 슬리브 청산 후에도 40평일 고점/저점 추적, 양봉 인벤토리 40거래일, 오칠존 슬롯 보장(대기열 우선+마지막 슬롯/하루 자리 예약, 14:30 해제, 안전장치 유지).",
-  "issued_at": "2026-12-19T03:10:52.260841+00:00",
-  "expires_at": "2027-03-19T03:10:52.260841+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.23-v2.7.9-us.zip.b64",
+  "sha256": "3439c3cd7a7ede067308074bd380e09558d563a5618000e4578057cfd29cd903",
+  "notes": "가상 슬리브 최대 적재: 오칠존 전체 슬리브(확인·먹거리 게이트 무관 전부 기록, 엄격 슬리브 병행), E6 재돌파 near 가상 슬리브 신규(눌림 저점 손절 기록, 기준봉/상한가 태그만), 국면 OFF에서도 가상 적재, 두 달 감시 확장. 실제 주문·점수 무변경. 미장 무변경.",
+  "issued_at": "2026-12-19T03:57:12+00:00",
+  "expires_at": "2027-03-19T03:57:12+00:00",
   "signature_alg": "ed25519",
-  "signature": "PtweV1d1OcwCI3J4RI3kudAyvYZpFEBnhDstkgIW10YR2zFzVfnkfH5CpAW7Rx8YeRD6A5ohc9FpwOOQwdxNCQ=="
+  "signature": "lKaVd8VGqnUZ1kJRtLX4Qf80VAtof7uJSzXsW6NvSmx6ce8S8EFPwAE4DpunyNKbhGh+BCglWo6U3n1mUVWBCQ=="
 }
