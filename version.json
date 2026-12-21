@@ -10,12 +10,10 @@
   "user_sha256": "ebc5aded37be57c1b0a50d58ae7ec4ede7389c092f8354cf75caa1f787a6d989",
   "disabled": false,
   "blocked_ids": [],
-  "blocked_key_hashes": [
-    "ec64ab72a3b156649c7e00b8171c979f65f40f189858aef96474d9dbec0edc30"
-  ],
+  "blocked_key_hashes": [],
   "message": "",
-  "issued_at": "2026-12-21T10:17:04.235085+00:00",
-  "expires_at": "2027-03-21T10:17:04.235085+00:00",
+  "issued_at": "2026-12-21T10:17:56.929573+00:00",
+  "expires_at": "2027-03-21T10:17:56.929573+00:00",
   "signature_alg": "ed25519",
-  "signature": "ukw9b+oaTXKth89NVBcr6+9nOQq5QedUYFPN7zuce5Mj//9/q54DihAOIwRayEDhNpGDeAkJltrUwppkNu8eAw=="
+  "signature": "V/fdY+Bmog9umX6GdDbY4FelcCLAsp1mE/eGoKV6DBT69367dChPnlFN9Qc55FgZVnHL0bU+WWcY3iqUGQAwAw=="
 }
