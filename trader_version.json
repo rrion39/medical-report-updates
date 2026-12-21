@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.40",
+  "kr_version": "v1.8.41",
   "us_version": "v2.7.9-us",
-  "published_at": "2026-12-20",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.40-v2.7.9-us.zip.b64",
-  "sha256": "22c2d823968f54b2e3a8543d548a69fdb5585f041b120e487c3fd94391678f0b",
-  "notes": "국장 2차 분할매도 확정: +5% 원래 수량 30% 매도 후 남은 70%, +10% 도달 시 바로 팔지 않고 고점 추적, 고점 대비 -2% 눌리면 남은 70%의 50%(원래 수량 35%) 매도(+7% 바닥·+25% 상한 안전장치), 나머지 원래 35%는 추세 꺾일 때까지 보유. 옛 기본값 눌림폭 3.0 저장 시에만 2.0 자동 전환, 직접 바꾼 값 보존. 미장·가상 슬리브 무변경.",
-  "issued_at": "2026-12-20T14:30:02+00:00",
-  "expires_at": "2027-03-20T14:30:02+00:00",
+  "published_at": "2026-12-21",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.41-v2.7.9-us.zip.b64",
+  "sha256": "ff610093a11929464c671f7088adec0067df585cb2a650f95d3cdb8cdd285f8b",
+  "notes": "국장 v1.8.41: 후발순환주 좁은122 분할매도 V2 가상 슬리브만 병행 기록(재돌파65+ V2는 PIT 재검증 음수로 제외, 기존 재돌파 슬리브·기법·가산 무변경). 속도 수정: 가상 저장 묶음, 오칠존 감시 캐시, 중복 대기 제거, 점검 주기 시작 기준, 가격 푸시 재사용. 실제 모의 주문·점수·실제 분할매도 무변경. 미장 무변경.",
+  "issued_at": "2026-12-21T00:41:00+00:00",
+  "expires_at": "2027-03-21T00:41:00+00:00",
   "signature_alg": "ed25519",
-  "signature": "0m3gZaoGfLPJE0Z9DyxYm1xcO8cLk/xsGpo3NvW5+Ax/cX2m0/SayUJnIcu49x8i/UvS8i0G0Watg53NSFNdDw=="
+  "signature": "i2j7k1O7FsRB4wblStKqWZ6whvmX8W0TceT6XtZRyC9sjqPQ4tU34OJ4embYVMCn38jjSNmGNUbY6ehd6x3TCg=="
 }
