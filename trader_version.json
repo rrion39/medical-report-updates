@@ -1,12 +1,12 @@
 {
   "kr_version": "v1.8.43",
-  "us_version": "v2.7.9-us",
+  "us_version": "v2.7.10-us",
   "published_at": "2026-12-21",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.43-v2.7.9-us.zip.b64",
-  "sha256": "80199ddfffa4d7d20e319ac38bb78b120afb858f6df012f43c6e9261635a2ccf",
-  "notes": "국장 v1.8.43: 우선순위 자동 연동 상한 3->15개(활성 추천 전체 순위 수신, 가산 1~3순위 무변경). 국면 OFF 추천종목 중간금액(한도 2/3, 300만원 기준 200만원) 진입 허용, 일반 종목 국면 OFF 차단 유지. 동시 보유 추천 5+일반 4 슬롯 분리. 추천종목 3거래일 무상승 시 교체 매도. 하루 신규 2종목·점수·손절·분할매도 무변경. 미장 무변경.",
-  "issued_at": "2026-12-21T09:43:10+00:00",
-  "expires_at": "2027-03-21T09:43:10+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.43-v2.7.10-us.zip.b64",
+  "sha256": "5f2c051a1e6ff5460cf133360a23fd10e5f4053d833c8067e376902d43c9031e",
+  "notes": "미장 v2.7.10-us: 국면 OFF 진입 확대(사용자 지시). RS 문턱 85->80, 금액 절반 소액($1,000)->종목당 한도 2/3 중간금액(약 $1,333), 분할매수 30:70 유지. RS 80 미만 차단, 국면 미상 중단(fail-closed) 유지. 동시 보유 설정값·하루 신규 2종목·교체 매매·분할매도 +10% 50%·+20% 20%·손절 무변경. 국장 v1.8.43 무변경.",
+  "issued_at": "2026-12-21T11:04:05+00:00",
+  "expires_at": "2027-03-21T11:04:05+00:00",
   "signature_alg": "ed25519",
-  "signature": "wIeID+WmMixmtPhT8HE5KF8YfLlZowB/PlBqRYydZC+IiuTBFUHS11WvAP8sFiB9maeBqpTKJV7smejSIzz/Bg=="
+  "signature": "FnxBzH9CBAHkFskDkvo5Ox/wAChRNF1TlNXheyjJq/81COb6UgZfs5QOZ71wU/c0mz/ApIdFYidaCBPktfWWBQ=="
 }
