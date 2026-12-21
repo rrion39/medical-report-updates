@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.42",
+  "kr_version": "v1.8.43",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-21",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.42-v2.7.9-us.zip.b64",
-  "sha256": "3cdc20a5b58a0c516984716df3661daa30f469d85bb31cc9f1cb1ff4673d6c8d",
-  "notes": "국장 v1.8.42: 타겟 체크·자료 넘기기. 감시목록(활성 추천·특별관리·정리) 단계 도달을 로컬에서 검사해 도달 자료만 Cloudflare로 넘긴다. 진입 분류(갭상승 매수 실패/매수가 미터치/터치 후 상승) 포함. 실제 모의 주문·점수·문턱 무변경.",
-  "issued_at": "2026-12-21T03:02:45+00:00",
-  "expires_at": "2027-03-21T03:02:45+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.43-v2.7.9-us.zip.b64",
+  "sha256": "80199ddfffa4d7d20e319ac38bb78b120afb858f6df012f43c6e9261635a2ccf",
+  "notes": "국장 v1.8.43: 우선순위 자동 연동 상한 3->15개(활성 추천 전체 순위 수신, 가산 1~3순위 무변경). 국면 OFF 추천종목 중간금액(한도 2/3, 300만원 기준 200만원) 진입 허용, 일반 종목 국면 OFF 차단 유지. 동시 보유 추천 5+일반 4 슬롯 분리. 추천종목 3거래일 무상승 시 교체 매도. 하루 신규 2종목·점수·손절·분할매도 무변경. 미장 무변경.",
+  "issued_at": "2026-12-21T09:43:10+00:00",
+  "expires_at": "2027-03-21T09:43:10+00:00",
   "signature_alg": "ed25519",
-  "signature": "SrQN6kp2uif47wIaOx3Wh038vZMjWpmpvxv9p3NyzZ4e2C+nBtJGOOOrzv6xx8GOkk7xf54jKUKwKH8cn0D/CQ=="
+  "signature": "wIeID+WmMixmtPhT8HE5KF8YfLlZowB/PlBqRYydZC+IiuTBFUHS11WvAP8sFiB9maeBqpTKJV7smejSIzz/Bg=="
 }
