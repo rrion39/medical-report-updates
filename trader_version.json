@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.41",
+  "kr_version": "v1.8.42",
   "us_version": "v2.7.9-us",
   "published_at": "2026-12-21",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.41-v2.7.9-us.zip.b64",
-  "sha256": "ff610093a11929464c671f7088adec0067df585cb2a650f95d3cdb8cdd285f8b",
-  "notes": "국장 v1.8.41: 후발순환주 좁은122 분할매도 V2 가상 슬리브만 병행 기록(재돌파65+ V2는 PIT 재검증 음수로 제외, 기존 재돌파 슬리브·기법·가산 무변경). 속도 수정: 가상 저장 묶음, 오칠존 감시 캐시, 중복 대기 제거, 점검 주기 시작 기준, 가격 푸시 재사용. 실제 모의 주문·점수·실제 분할매도 무변경. 미장 무변경.",
-  "issued_at": "2026-12-21T00:41:00+00:00",
-  "expires_at": "2027-03-21T00:41:00+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.42-v2.7.9-us.zip.b64",
+  "sha256": "3cdc20a5b58a0c516984716df3661daa30f469d85bb31cc9f1cb1ff4673d6c8d",
+  "notes": "국장 v1.8.42: 타겟 체크·자료 넘기기. 감시목록(활성 추천·특별관리·정리) 단계 도달을 로컬에서 검사해 도달 자료만 Cloudflare로 넘긴다. 진입 분류(갭상승 매수 실패/매수가 미터치/터치 후 상승) 포함. 실제 모의 주문·점수·문턱 무변경.",
+  "issued_at": "2026-12-21T03:02:45+00:00",
+  "expires_at": "2027-03-21T03:02:45+00:00",
   "signature_alg": "ed25519",
-  "signature": "i2j7k1O7FsRB4wblStKqWZ6whvmX8W0TceT6XtZRyC9sjqPQ4tU34OJ4embYVMCn38jjSNmGNUbY6ehd6x3TCg=="
+  "signature": "SrQN6kp2uif47wIaOx3Wh038vZMjWpmpvxv9p3NyzZ4e2C+nBtJGOOOrzv6xx8GOkk7xf54jKUKwKH8cn0D/CQ=="
 }
