@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.43",
+  "kr_version": "v1.8.44",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-21",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.43-v2.7.10-us.zip.b64",
-  "sha256": "5f2c051a1e6ff5460cf133360a23fd10e5f4053d833c8067e376902d43c9031e",
-  "notes": "미장 v2.7.10-us: 국면 OFF 진입 확대(사용자 지시). RS 문턱 85->80, 금액 절반 소액($1,000)->종목당 한도 2/3 중간금액(약 $1,333), 분할매수 30:70 유지. RS 80 미만 차단, 국면 미상 중단(fail-closed) 유지. 동시 보유 설정값·하루 신규 2종목·교체 매매·분할매도 +10% 50%·+20% 20%·손절 무변경. 국장 v1.8.43 무변경.",
-  "issued_at": "2026-12-21T11:04:05+00:00",
-  "expires_at": "2027-03-21T11:04:05+00:00",
+  "published_at": "2026-12-22",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.44-v2.7.10-us.zip.b64",
+  "sha256": "6a6952860ac84b2813cb41cccafb6a2acbd1dd016bfaed913f309c11c1687dbb",
+  "notes": "국장 v1.8.44: 오칠존 7할존 전용 슬롯 2종목·종목당 100만원 모의 투입(사용자 지시). 양봉정리 기준봉(+15% 양봉·거래대금 500억급) 후 7할존 ±3% 구간·확인 신호에서 진입, 추천 5+일반 4와 별도 슬롯, 하루 신규 2종목 제한 미소비, 국면 OFF 진입 허용(데이터 없음 차단 유지). 분할매도·손절 기존 규칙. 오칠존 존 오차범위 ±2%->±3%. 미장 무변경.",
+  "issued_at": "2026-12-22T11:18:52+00:00",
+  "expires_at": "2027-03-22T11:18:52+00:00",
   "signature_alg": "ed25519",
-  "signature": "FnxBzH9CBAHkFskDkvo5Ox/wAChRNF1TlNXheyjJq/81COb6UgZfs5QOZ71wU/c0mz/ApIdFYidaCBPktfWWBQ=="
+  "signature": "GU9vOcVteNGKkrqiKpWYTLICgNVGgV4Bs+MTT3NIiTRfX3YqvjDQr28wUiaLqnz2sjTCjPfv3ki2YmurmS7rBA=="
 }
