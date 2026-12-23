@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.44",
+  "kr_version": "v1.8.45",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-22",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.44-v2.7.10-us.zip.b64",
-  "sha256": "6a6952860ac84b2813cb41cccafb6a2acbd1dd016bfaed913f309c11c1687dbb",
-  "notes": "국장 v1.8.44: 오칠존 7할존 전용 슬롯 2종목·종목당 100만원 모의 투입(사용자 지시). 양봉정리 기준봉(+15% 양봉·거래대금 500억급) 후 7할존 ±3% 구간·확인 신호에서 진입, 추천 5+일반 4와 별도 슬롯, 하루 신규 2종목 제한 미소비, 국면 OFF 진입 허용(데이터 없음 차단 유지). 분할매도·손절 기존 규칙. 오칠존 존 오차범위 ±2%->±3%. 미장 무변경.",
-  "issued_at": "2026-12-22T11:18:52+00:00",
-  "expires_at": "2027-03-22T11:18:52+00:00",
+  "published_at": "2026-12-23",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.45-v2.7.10-us.zip.b64",
+  "sha256": "4b640dcf26910cb3ae466e62d4e3547320cb53ffe9e7c67a3dccf25d8321de97",
+  "notes": "국장 v1.8.45: 과거 3분봉 수집 기능 추가(사용자 지시). 종목코드 입력 또는 최근 후보 자동 채우기, ka10080 연속조회로 종목당 과거 끝까지(최대 약 1년) 수집, 페이지마다 CSV 저장+체크포인트로 429·중단 시 이어받기, zip 내보내기(키·설정 제외). 수집 전용이며 자동매매 로직 무변경. 미장 무변경.",
+  "issued_at": "2026-12-23T01:06:23+00:00",
+  "expires_at": "2027-03-23T01:06:23+00:00",
   "signature_alg": "ed25519",
-  "signature": "GU9vOcVteNGKkrqiKpWYTLICgNVGgV4Bs+MTT3NIiTRfX3YqvjDQr28wUiaLqnz2sjTCjPfv3ki2YmurmS7rBA=="
+  "signature": "IzJwEN9DfjyKeExtpKHELU18PErSqez+TJyrdzlcw2pYYRk/UQ6YXkrkE93p55U9saJFx5LfcbP7x7RNnvm6DQ=="
 }
