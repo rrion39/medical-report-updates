@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.46",
+  "kr_version": "v1.8.47",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-24",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.46-v2.7.10-us.zip.b64",
-  "sha256": "3cddfe678848df6e94502d407fc0fcd5e5942cd54bc444b3994b93b6a2471ccd",
-  "notes": "국장 v1.8.46: 다양화 수정안 가상 슬리브 3개(대장주·바닥·3분포착 5할존 눌림, 기록 전용·주문 무관, PF 게이트 미달 검증 중)와 모의 상태 실시간 푸시(보유·손익·슬리브 성적 1분 간격, 토큰 인증, 공유 화면 미노출) 추가. 실제 모의 주문·점수·손절·목표 로직 무변경. 미장 무변경.",
-  "issued_at": "2026-12-24T09:12:18+00:00",
-  "expires_at": "2027-03-24T09:12:18+00:00",
+  "published_at": "2026-12-25",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.47-v2.7.10-us.zip.b64",
+  "sha256": "7b71f9bdbdb6d3557460676f4c441b2af940b22000b20e9ef595e8ca8c5a8c09",
+  "notes": "국장 v1.8.47: 차트모양 종배(chart-shape-jongbae v1.0) 전용 슬롯 2종목·종목당 100만원 추가(일반 4→2 재배분, 총 11 유지, 하루 최대 2, 하루 신규 제한 미소비). 15:00~15:20 점수 70+, 2~3배는 80+, 3배+ 우선순위 +10, 시장 게이트·국면 OFF·재료 미확인 진입 금지, 오칠존 겹치면 오칠존 우선. 청산 다음 거래일 시가 전량, 하드 손절 -10%. 손실 청산 시 바닥다지기 추적 후 확인되면 재추천 후보(이전 손실 병기). 손절 시 바닥다지기 추적 후 재추적으로 복수 가능(바닥이 다져질때만 가능). 시장의 상황에 따라 시가보다 하락하는 경우가 있으니 투자에 유의하세요. 게이트 미달 검증 중, 모의 전용. 미장 무변경.",
+  "issued_at": "2026-12-25T10:13:24+00:00",
+  "expires_at": "2027-03-25T10:13:24+00:00",
   "signature_alg": "ed25519",
-  "signature": "v/lVJdlsw3THPqGuqQ/GJLhb+ejXJHrkHVbnRh0EylNQgY/WGT/wlnucVujy0ySR13uxlr6EOELxJpO95AfMAA=="
+  "signature": "jECbhRALO7ExYPfXXM2xwQ6vLnmB93kN2JtG5d+u0bb7wgiMAD5PG2N+Ln6/qqURsttp23oEwVUu4dJFF0+kAQ=="
 }
