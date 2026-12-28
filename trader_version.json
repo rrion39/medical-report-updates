@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.47",
+  "kr_version": "v1.8.48",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-25",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.47-v2.7.10-us.zip.b64",
-  "sha256": "7b71f9bdbdb6d3557460676f4c441b2af940b22000b20e9ef595e8ca8c5a8c09",
-  "notes": "국장 v1.8.47: 차트모양 종배(chart-shape-jongbae v1.0) 전용 슬롯 2종목·종목당 100만원 추가(일반 4→2 재배분, 총 11 유지, 하루 최대 2, 하루 신규 제한 미소비). 15:00~15:20 점수 70+, 2~3배는 80+, 3배+ 우선순위 +10, 시장 게이트·국면 OFF·재료 미확인 진입 금지, 오칠존 겹치면 오칠존 우선. 청산 다음 거래일 시가 전량, 하드 손절 -10%. 손실 청산 시 바닥다지기 추적 후 확인되면 재추천 후보(이전 손실 병기). 손절 시 바닥다지기 추적 후 재추적으로 복수 가능(바닥이 다져질때만 가능). 시장의 상황에 따라 시가보다 하락하는 경우가 있으니 투자에 유의하세요. 게이트 미달 검증 중, 모의 전용. 미장 무변경.",
-  "issued_at": "2026-12-25T10:13:24+00:00",
-  "expires_at": "2027-03-25T10:13:24+00:00",
+  "published_at": "2026-12-28",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.48-v2.7.10-us.zip.b64",
+  "sha256": "296f5d4c21b21ac0cb581c98438a22b5ad1e2368bbe01e06aba803293afcd999",
+  "notes": "국장 v1.8.48: 전 종목 3일 정체 교체. 3거래일 경과+수익 +3% 미만이면 전량 매도해 슬롯을 비운다(기존 추천종목만 적용하던 3일 무상승 교체를 전 종목으로 확대). 손절·분할매도가 먼저 걸리면 그쪽 우선, 분할매도까지 간 종목은 제외. 백테스트에서는 기대값이 낮아졌으나 회전 구조로 확정. 모의 전용. 미장 무변경.",
+  "issued_at": "2026-12-28T12:49:42+00:00",
+  "expires_at": "2027-03-28T12:49:42+00:00",
   "signature_alg": "ed25519",
-  "signature": "jECbhRALO7ExYPfXXM2xwQ6vLnmB93kN2JtG5d+u0bb7wgiMAD5PG2N+Ln6/qqURsttp23oEwVUu4dJFF0+kAQ=="
+  "signature": "xEawyM/R0mRJyZp+8/e9Fb9xnz4gx4MSgHmJHLV++v7dBN4CRPAY/eNmca8+aSicVnkp1iwPvuRCEEQpx2C4DA=="
 }
