@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.52",
+  "kr_version": "v1.8.53",
   "us_version": "v2.7.10-us",
   "published_at": "2026-12-30",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.52-v2.7.10-us.zip.b64",
-  "sha256": "c69cc0cf0a08beb5a4010d3e70605318798889e971d22fc211c0f3d4a09fec2d",
-  "notes": "국장 v1.8.52: 우선순위·테마 자동 연동 날짜 불일치 수정. 08:30부터 조회해 개장과 동시 적용, 날짜 불일치는 실패로 세지 않고 5분마다 재확인하며 경고 로그를 남긴다. 낮은타점/높은타점 단타 슬리브, A형 시초가 제외, 눌림오칠+갭필터 슬리브 포함. 모의 전용. 미장 무변경.",
-  "issued_at": "2026-12-29T15:14:57.988170+00:00",
-  "expires_at": "2027-03-29T15:14:57.988170+00:00",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.53-v2.7.10-us.zip.b64",
+  "sha256": "392f1eef1551c8e3cee0d024cd8fbd7d63cc5c0335f4bead728c4ab2a7efdf91",
+  "notes": "국장 v1.8.53: 허용 손실 기준 금액 계산을 실제 모의 주문에 적용. 자산 1%를 허용 손실로 보고 손절 거리로 나눠 종목당 금액을 정하며 기존 한도 300만원이 상한, 하한은 한도 1/6. 손절 거리 정보 없으면 기존 한도. 모의 전용. 미장 무변경.",
+  "issued_at": "2026-12-29T15:56:34+00:00",
+  "expires_at": "2027-03-29T15:56:34+00:00",
   "signature_alg": "ed25519",
-  "signature": "4U62Vu+hyhRHRPK5mNwe6P7Z8qWpWJne97hfLrg9qp7mr9Ma4aJ8lmEgaEV30VZZLvZSrl0/g18i6RnJ/8OTBw=="
+  "signature": "O5zSOqJLMmmWsY9Bc1+4kX+YUmr0yVxUWqoaEw8RObP54YghVM/0Z4bN6dsx1QuBVKx8lzoLaZ6WqIpg0VXbBA=="
 }
