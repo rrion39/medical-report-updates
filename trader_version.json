@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.48",
+  "kr_version": "v1.8.52",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-28",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.48-v2.7.10-us.zip.b64",
-  "sha256": "296f5d4c21b21ac0cb581c98438a22b5ad1e2368bbe01e06aba803293afcd999",
-  "notes": "국장 v1.8.48: 전 종목 3일 정체 교체. 3거래일 경과+수익 +3% 미만이면 전량 매도해 슬롯을 비운다(기존 추천종목만 적용하던 3일 무상승 교체를 전 종목으로 확대). 손절·분할매도가 먼저 걸리면 그쪽 우선, 분할매도까지 간 종목은 제외. 백테스트에서는 기대값이 낮아졌으나 회전 구조로 확정. 모의 전용. 미장 무변경.",
-  "issued_at": "2026-12-28T12:49:42+00:00",
-  "expires_at": "2027-03-28T12:49:42+00:00",
+  "published_at": "2026-12-30",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.52-v2.7.10-us.zip.b64",
+  "sha256": "c69cc0cf0a08beb5a4010d3e70605318798889e971d22fc211c0f3d4a09fec2d",
+  "notes": "국장 v1.8.52: 우선순위·테마 자동 연동 날짜 불일치 수정. 08:30부터 조회해 개장과 동시 적용, 날짜 불일치는 실패로 세지 않고 5분마다 재확인하며 경고 로그를 남긴다. 낮은타점/높은타점 단타 슬리브, A형 시초가 제외, 눌림오칠+갭필터 슬리브 포함. 모의 전용. 미장 무변경.",
+  "issued_at": "2026-12-29T15:14:57.988170+00:00",
+  "expires_at": "2027-03-29T15:14:57.988170+00:00",
   "signature_alg": "ed25519",
-  "signature": "xEawyM/R0mRJyZp+8/e9Fb9xnz4gx4MSgHmJHLV++v7dBN4CRPAY/eNmca8+aSicVnkp1iwPvuRCEEQpx2C4DA=="
+  "signature": "4U62Vu+hyhRHRPK5mNwe6P7Z8qWpWJne97hfLrg9qp7mr9Ma4aJ8lmEgaEV30VZZLvZSrl0/g18i6RnJ/8OTBw=="
 }
