@@ -1,12 +1,12 @@
 {
-  "kr_version": "v1.8.53",
+  "kr_version": "v1.8.56",
   "us_version": "v2.7.10-us",
-  "published_at": "2026-12-30",
-  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.53-v2.7.10-us.zip.b64",
-  "sha256": "392f1eef1551c8e3cee0d024cd8fbd7d63cc5c0335f4bead728c4ab2a7efdf91",
-  "notes": "국장 v1.8.53: 허용 손실 기준 금액 계산을 실제 모의 주문에 적용. 자산 1%를 허용 손실로 보고 손절 거리로 나눠 종목당 금액을 정하며 기존 한도 300만원이 상한, 하한은 한도 1/6. 손절 거리 정보 없으면 기존 한도. 모의 전용. 미장 무변경.",
-  "issued_at": "2026-12-29T15:56:34+00:00",
-  "expires_at": "2027-03-29T15:56:34+00:00",
+  "published_at": "2027-01-02",
+  "zip_b64_url": "https://raw.githubusercontent.com/rrion39/medical-report-updates/main/trader/kiwoom-mock-trader-v1.8.56-v2.7.10-us.zip.b64",
+  "sha256": "62749177788fc842bb6a2626c9555e43c8abc7af6c7aafbb75259b791c0270db",
+  "notes": "국장 v1.8.56: 장 종료 후 자동 내보내기. 거래일 15:40 이후 분석 zip을 자동 생성해 Drive 동기화 폴더(찰떡이 백업)에 복사, 최근 7개만 유지. 설정·키 파일 제외. 모의 전용. 미장 무변경.",
+  "issued_at": "2027-01-01T14:47:53+00:00",
+  "expires_at": "2027-04-01T14:47:53+00:00",
   "signature_alg": "ed25519",
-  "signature": "O5zSOqJLMmmWsY9Bc1+4kX+YUmr0yVxUWqoaEw8RObP54YghVM/0Z4bN6dsx1QuBVKx8lzoLaZ6WqIpg0VXbBA=="
+  "signature": "ceXkuVm2jGaSWjcKEfDlRyx/T2q/n2Fs4iNVtcdX/C4ET0Ewgqj8jpeTy6z/10/UlGu5AJXQkQyhQ6diyECrDA=="
 }
